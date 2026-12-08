@@ -90,7 +90,8 @@
       "duration": 106,
       "age": "18+",
       "poster": "dobry-chlopiec.jpg",
-      "cast": "Andrea Riseborough, Anson Boon, Kit Rakusen, Stephen Graham"
+      "cast": "Andrea Riseborough, Anson Boon, Kit Rakusen, Stephen Graham",
+      "ticketUrl": "https://ekobilet.pl/moksial/dobry-chlopiec-65096/648461-bilety-na-film"
     },
     {
       "date": "12.12.2026",
@@ -104,7 +105,8 @@
       "distributor": "Stowarzyszenie Nowe Horyzonty",
       "duration": 53,
       "age": "5+",
-      "poster": "swieta-z-astrid-lindgren.jpg"
+      "poster": "swieta-z-astrid-lindgren.jpg",
+      "ticketUrl": "https://ekobilet.pl/moksial/swieta-z-astrid-lindgren-65099/648464-bilety-na-film"
     },
     {
       "date": "12.12.2026",
@@ -119,7 +121,8 @@
       "duration": 105,
       "age": "9+",
       "poster": "szkola-magicznych-zwierzat-3.jpg",
-      "cast": "Emilia Maier, Emilia Pieske, Lois Schifrovsky, Luis Vorbach"
+      "cast": "Emilia Maier, Emilia Pieske, Lois Schifrovsky, Luis Vorbach",
+      "ticketUrl": "https://ekobilet.pl/moksial/szkola-magicznych-zwierzat-3-65100/648465-bilety-na-film"
     },
     {
       "date": "12.12.2026",
@@ -134,7 +137,8 @@
       "duration": 93,
       "age": "16+",
       "poster": "uwierz-w-mikolaja.jpg",
-      "cast": "Aleksandra Grabowska, Cezary Żak, Dorota Kolak, Teresa Lipowska"
+      "cast": "Aleksandra Grabowska, Cezary Żak, Dorota Kolak, Teresa Lipowska",
+      "ticketUrl": "https://ekobilet.pl/moksial/uwierz-w-mikolaja-55541/648466-bilety-na-film"
     },
     {
       "date": "17.12.2026",
@@ -151,11 +155,12 @@
       "poster": "swieta-inaczej.jpg",
       "cast": "Adam Zdrójkowski, Daria Widawska, Karol Dziuba, Oskar Wojciechowski, Wiktoria Gąsiewska",
       "cycle": "Seans Seniora",
-      "senior": true
+      "senior": true,
+      "ticketUrl": "https://ekobilet.pl/moksial/swieta-inaczej-55542/648467-bilety-na-film"
     },
     {
       "date": "18.12.2026",
-      "time": "15:30",
+      "time": "15:00",
       "title": "Miasto w blasku świąt",
       "year": 2025,
       "type": "Fabularny",
@@ -167,7 +172,8 @@
       "age": "12+",
       "poster": "miasto-w-blasku-swiat.jpg",
       "cast": "Alice Eve, Derek Jacobi, Kiefer Sutherland, Rebel Wilson",
-      "dkf": true
+      "dkf": true,
+      "ticketUrl": "https://ekobilet.pl/moksial/miasto-w-blasku-swiat-65101/648468-bilety-na-film"
     },
     {
       "date": "18.12.2026",
@@ -182,7 +188,8 @@
       "duration": 120,
       "age": "16+",
       "poster": "droga-do-vermiglio.jpg",
-      "cast": "Giuseppe de Domenico, Martina Scrinzi, Roberta Rovelli, Tommaso Ragno"
+      "cast": "Giuseppe de Domenico, Martina Scrinzi, Roberta Rovelli, Tommaso Ragno",
+      "ticketUrl": "https://ekobilet.pl/moksial/droga-do-vermiglio-65102/648469-bilety-na-film"
     }
   ]
 }
